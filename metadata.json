@@ -1,0 +1,6 @@
+{
+  "name": "Polla Flor de Margarita",
+  "description": "Sistema oficial de apuestas y Polla Flor de Margarita en tiempo real con sincronización de horarios, reportes financieros y notificador WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

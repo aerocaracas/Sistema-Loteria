@@ -1,0 +1,391 @@
+@import "tailwindcss";
+
+/* ========================================================================= */
+/* DASHTIC SALES DASHBOARD PALETTE — LIGHT MODE INTERFACE                   */
+/* Strictly inspired by the reference image:                                 */
+/* - Canvas: #f0f2f8 (soft grayish-lavender off-white)                       */
+/* - Cards: #ffffff with soft elevated shadow 0 4px 20px rgba(112,144,176,..)*/
+/* - Primary Accent: #10b981 (WhatsApp Emerald Green for buttons, pills, active tabs) */
+/* - Metric Accents: #10b981 (Emerald), #ff5c75 (Coral), #6366f1 (Violet), #f59f00 (Gold)*/
+/* - Typography: #182238 (Headings/Stats), #64748b (Labels), #94a3b8 (Muted) */
+/* ========================================================================= */
+
+html.light,
+[data-theme="light"],
+.light-theme {
+  color-scheme: light;
+  background-color: #f0f2f8;
+  color: #182238;
+}
+
+/* Base Light Mode Layout & Backgrounds */
+html.light .light-theme,
+[data-theme="light"],
+.light-theme {
+  background-color: #f0f2f8 !important;
+}
+
+/* Primary Containers & Major Cards (formerly dark slate-900) */
+html.light .bg-slate-900,
+[data-theme="light"] .bg-slate-900,
+.light-theme .bg-slate-900 {
+  background-color: #ffffff !important;
+  border-color: #e8ecf4 !important;
+  box-shadow: 0 4px 20px -2px rgba(112, 144, 176, 0.12), 0 2px 6px -1px rgba(112, 144, 176, 0.08) !important;
+}
+
+/* Secondary Panels, Sub-cards, Search Inputs & Nested Boxes (formerly dark slate-950) */
+html.light .bg-slate-950,
+[data-theme="light"] .bg-slate-950,
+.light-theme .bg-slate-950 {
+  background-color: #f5f7fb !important;
+  border-color: #e8ecf4 !important;
+}
+
+/* Elevated Badges, Pill Backgrounds & Inactive Buttons (formerly dark slate-800) */
+html.light .bg-slate-800,
+[data-theme="light"] .bg-slate-800,
+.light-theme .bg-slate-800 {
+  background-color: #eef2f9 !important;
+  border-color: #e2e8f0 !important;
+  color: #475569 !important;
+}
+
+/* Hover States for Neutral Elements */
+html.light .hover\:bg-slate-800:hover,
+[data-theme="light"] .hover\:bg-slate-800:hover,
+.light-theme .hover\:bg-slate-800:hover,
+html.light .hover\:bg-slate-850:hover,
+[data-theme="light"] .hover\:bg-slate-850:hover,
+.light-theme .hover\:bg-slate-850:hover,
+html.light .hover\:bg-slate-900:hover,
+[data-theme="light"] .hover\:bg-slate-900:hover,
+.light-theme .hover\:bg-slate-900:hover,
+html.light .hover\:bg-slate-950:hover,
+[data-theme="light"] .hover\:bg-slate-950:hover,
+.light-theme .hover\:bg-slate-950:hover {
+  background-color: #e2e8f4 !important;
+  color: #182238 !important;
+}
+
+/* Borders & Dividers */
+html.light .border-slate-800,
+[data-theme="light"] .border-slate-800,
+.light-theme .border-slate-800,
+html.light .border-slate-850,
+[data-theme="light"] .border-slate-850,
+.light-theme .border-slate-850,
+html.light .border-slate-900,
+[data-theme="light"] .border-slate-900,
+.light-theme .border-slate-900,
+html.light .border-slate-700,
+[data-theme="light"] .border-slate-700,
+.light-theme .border-slate-700 {
+  border-color: #e8ecf4 !important;
+}
+
+html.light .divide-slate-800 > :not([hidden]) ~ :not([hidden]),
+[data-theme="light"] .divide-slate-800 > :not([hidden]) ~ :not([hidden]),
+.light-theme .divide-slate-800 > :not([hidden]) ~ :not([hidden]),
+html.light .divide-slate-700 > :not([hidden]) ~ :not([hidden]),
+[data-theme="light"] .divide-slate-700 > :not([hidden]) ~ :not([hidden]),
+.light-theme .divide-slate-700 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #e8ecf4 !important;
+}
+
+/* Typography in Light Mode: Dashtic Palette */
+html.light .text-white:not([class*="bg-"]):not([class*="badge"]):not([class*="!text-white"]),
+[data-theme="light"] .text-white:not([class*="bg-"]):not([class*="badge"]):not([class*="!text-white"]),
+.light-theme .text-white:not([class*="bg-"]):not([class*="badge"]):not([class*="!text-white"]) {
+  color: #182238 !important;
+}
+
+html.light .\!text-white,
+[data-theme="light"] .\!text-white,
+.light-theme .\!text-white {
+  color: #ffffff !important;
+}
+
+html.light .text-slate-100,
+[data-theme="light"] .text-slate-100,
+.light-theme .text-slate-100,
+html.light .text-slate-200,
+[data-theme="light"] .text-slate-200,
+.light-theme .text-slate-200 {
+  color: #182238 !important;
+}
+
+html.light .text-slate-300,
+[data-theme="light"] .text-slate-300,
+.light-theme .text-slate-300,
+html.light .text-slate-400,
+[data-theme="light"] .text-slate-400,
+.light-theme .text-slate-400 {
+  color: #64748b !important;
+}
+
+html.light .text-slate-500,
+[data-theme="light"] .text-slate-500,
+.light-theme .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+/* Primary Brand Color: WhatsApp Emerald Green #10b981 */
+html.light button.bg-emerald-600,
+[data-theme="light"] button.bg-emerald-600,
+.light-theme button.bg-emerald-600,
+html.light button.bg-emerald-500,
+[data-theme="light"] button.bg-emerald-500,
+.light-theme button.bg-emerald-500,
+html.light .btn-primary,
+[data-theme="light"] .btn-primary {
+  background-color: #10b981 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.25) !important;
+}
+
+html.light button.bg-emerald-600:hover,
+[data-theme="light"] button.bg-emerald-600:hover,
+.light-theme button.bg-emerald-600:hover,
+html.light button.bg-emerald-500:hover,
+[data-theme="light"] button.bg-emerald-500:hover,
+.light-theme button.bg-emerald-500:hover {
+  background-color: #059669 !important;
+}
+
+/* Primary Active Badges & Highlight Pills (WhatsApp Soft Emerald #effbf5) */
+html.light .bg-emerald-500\/10,
+[data-theme="light"] .bg-emerald-500\/10,
+.light-theme .bg-emerald-500\/10,
+html.light .bg-emerald-500\/15,
+[data-theme="light"] .bg-emerald-500\/15,
+.light-theme .bg-emerald-500\/15,
+html.light .bg-emerald-500\/20,
+[data-theme="light"] .bg-emerald-500\/20,
+.light-theme .bg-emerald-500\/20 {
+  background-color: #effbf5 !important;
+  color: #10b981 !important;
+  border-color: #a7f3d0 !important;
+}
+
+/* Coral / Rose Badges (From Dashtic Stopwatch & -43.2% negative trend) */
+html.light .bg-rose-500\/10,
+[data-theme="light"] .bg-rose-500\/10,
+.light-theme .bg-rose-500\/10,
+html.light .bg-rose-500\/20,
+[data-theme="light"] .bg-rose-500\/20,
+.light-theme .bg-rose-500\/20,
+html.light .bg-red-500\/20,
+[data-theme="light"] .bg-red-500\/20,
+.light-theme .bg-red-500\/20 {
+  background-color: #fff1f2 !important;
+  color: #ff5c75 !important;
+  border-color: #fecdd3 !important;
+}
+
+html.light .text-rose-400,
+[data-theme="light"] .text-rose-400,
+.light-theme .text-rose-400,
+html.light .text-red-400,
+[data-theme="light"] .text-red-400,
+.light-theme .text-red-400 {
+  color: #ff5c75 !important;
+}
+
+/* Violet / Purple Badges (From Dashtic Refund Requests #6366f1) */
+html.light .bg-purple-500\/10,
+[data-theme="light"] .bg-purple-500\/10,
+.light-theme .bg-purple-500\/10,
+html.light .bg-purple-500\/20,
+[data-theme="light"] .bg-purple-500\/20,
+.light-theme .bg-purple-500\/20 {
+  background-color: #f5f3ff !important;
+  color: #6366f1 !important;
+  border-color: #ddd6fe !important;
+}
+
+html.light .text-purple-400,
+[data-theme="light"] .text-purple-400,
+.light-theme .text-purple-400 {
+  color: #6366f1 !important;
+}
+
+/* Gold / Amber Badges (From Dashtic Trophy #f59f00) */
+html.light .bg-amber-500\/10,
+[data-theme="light"] .bg-amber-500\/10,
+.light-theme .bg-amber-500\/10,
+html.light .bg-amber-500\/20,
+[data-theme="light"] .bg-amber-500\/20,
+.light-theme .bg-amber-500\/20 {
+  background-color: #fffbeb !important;
+  color: #f59f00 !important;
+  border-color: #fde68a !important;
+}
+
+html.light .text-amber-400,
+[data-theme="light"] .text-amber-400,
+.light-theme .text-amber-400 {
+  color: #f59f00 !important;
+}
+
+/* Form Controls & Inputs */
+html.light input:not([type="checkbox"]):not([type="radio"]),
+[data-theme="light"] input:not([type="checkbox"]):not([type="radio"]),
+.light-theme input:not([type="checkbox"]):not([type="radio"]),
+html.light select,
+[data-theme="light"] select,
+.light-theme select,
+html.light textarea,
+[data-theme="light"] textarea,
+.light-theme textarea {
+  background-color: #ffffff !important;
+  color: #182238 !important;
+  border-color: #dbe2ec !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+}
+
+html.light input::placeholder,
+[data-theme="light"] input::placeholder,
+.light-theme input::placeholder,
+html.light textarea::placeholder,
+[data-theme="light"] textarea::placeholder,
+.light-theme textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+html.light input:focus,
+[data-theme="light"] input:focus,
+.light-theme input:focus,
+html.light select:focus,
+[data-theme="light"] select:focus,
+.light-theme select:focus,
+html.light textarea:focus,
+[data-theme="light"] textarea:focus,
+.light-theme textarea:focus {
+  border-color: #10b981 !important;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15) !important;
+}
+
+/* Table Headers in Light Mode (Crisp clean subpanel like Dashtic) */
+html.light thead,
+[data-theme="light"] thead,
+.light-theme thead,
+html.light th,
+[data-theme="light"] th,
+.light-theme th {
+  background-color: #f5f7fb !important;
+  color: #64748b !important;
+  border-color: #e8ecf4 !important;
+}
+
+/* Modal Backdrops in Light Mode */
+html.light .fixed.inset-0.bg-black\/70,
+[data-theme="light"] .fixed.inset-0.bg-black\/70,
+.light-theme .fixed.inset-0.bg-black\/70,
+html.light .fixed.inset-0.bg-black\/80,
+[data-theme="light"] .fixed.inset-0.bg-black\/80,
+.light-theme .fixed.inset-0.bg-black\/80,
+html.light .fixed.inset-0.bg-black\/60,
+[data-theme="light"] .fixed.inset-0.bg-black\/60,
+.light-theme .fixed.inset-0.bg-black\/60 {
+  background-color: rgba(24, 34, 56, 0.5) !important;
+  backdrop-filter: blur(4px);
+}
+
+/* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.45);
+}
+
+/* ========================================================================= */
+/* LOCAL PRINTER & SYSTEM PRINT DIALOG STYLES                                */
+/* ========================================================================= */
+@media print {
+  @page {
+    margin: 5mm 10mm 5mm 5mm; /* Ampliado margen derecho (10mm) para evitar cortes en impresoras locales */
+    size: auto;
+  }
+
+  /* Reset document background for local device printers */
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Hide all surrounding page UI during print */
+  body * {
+    visibility: hidden !important;
+  }
+
+  /* Make only the ticket receipt dialog and its contents visible */
+  #ticket-receipt-modal-dialog,
+  #ticket-receipt-modal-dialog *,
+  #printable-ticket-receipt,
+  #printable-ticket-receipt *,
+  #printable-ticket-receipt-loteria,
+  #printable-ticket-receipt-loteria *,
+  #printable-ticket-receipt-polla,
+  #printable-ticket-receipt-polla *,
+  .printable-receipt-card,
+  .printable-receipt-card * {
+    visibility: visible !important;
+  }
+
+  /* Format ticket receipt for local thermal (80mm/58mm) or standard printers */
+  #ticket-receipt-modal-dialog,
+  #printable-ticket-receipt,
+  #printable-ticket-receipt-loteria,
+  #printable-ticket-receipt-polla,
+  .printable-receipt-card {
+    position: relative !important;
+    width: 260px !important; /* Ancho ajustado para dejar espacio libre al borde derecho */
+    max-width: 90% !important;
+    margin: 0 auto !important;
+    padding: 12px 20px 12px 12px !important; /* Margen/Padding derecho holgado (20px) */
+    box-sizing: border-box !important;
+    word-break: break-word !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: 1px dashed #000000 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Ensure text, borders, and QR codes print high-contrast black on white */
+  #ticket-receipt-modal-dialog *,
+  #printable-ticket-receipt *,
+  #printable-ticket-receipt-loteria *,
+  #printable-ticket-receipt-polla *,
+  .printable-receipt-card * {
+    color: #000000 !important;
+    border-color: #000000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    font-size: 11px !important;
+  }
+
+  /* Hide interactive buttons during actual print output */
+  button,
+  .no-print,
+  #ticket-receipt-modal-backdrop {
+    display: none !important;
+    visibility: hidden !important;
+  }
+}
